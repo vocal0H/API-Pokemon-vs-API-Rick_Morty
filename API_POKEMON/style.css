@@ -1,0 +1,36 @@
+*{  
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  
+}
+
+
+body{
+    background-color: #fff;
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* border: 1px solid rgb(115, 115, 115); */
+    margin: 150px;
+    background-image: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%);
+    /* border: 2px solid rgb(9, 255, 0); */
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 25px;
+    padding-bottom: 20px;
+
+    
+}
+
+h2{
+    color: red;
+}
+
+img{
+    width:200px;
+    height:200px;
+}
+    
